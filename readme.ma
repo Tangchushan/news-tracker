@@ -21,5 +21,5 @@
 ### 安装步骤
 1. 克隆代码仓库：
 ```bash
-git clone https://github.com/your-username/news-tracker.git
+git clone https://github.com/Tangchushan/news-tracker.git
 cd news-tracker
